@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "personal-skill-hub",
+  "version": "0.1.0",
+  "description": "Cross-device web research workflow: search, cross-check, attribute sources, and report findings.",
+  "author": { "name": "SUMUXINS" },
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Personal Skill Hub",
+        "shortDescription": "跨设备联网检索与核实",
+        "longDescription": "统一 ChatGPT 上的检索、交叉核实、来源引用和研究结论流程。使用宿主可用的搜索能力；不提供 Tavily/Exa 远程 MCP 接口。",
+        "developerName": "SUMUXINS",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": "使用 web-research 工作流搜索并核实近期 AI 资讯，注明日期和来源。"
+      }
+    }
+  }
+}

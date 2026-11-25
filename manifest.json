@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "hub_version": "0.1.0",
+  "skills": [
+    {
+      "name": "web-search",
+      "local_path": "vendor/inference-sh/web-search",
+      "sha256": "2bb29fa465a2ff4f070f41f520d00e1ad52cfb1fb3be9c2cb0ae59b219687987",
+      "source": {
+        "repo": "inference-sh/skills",
+        "commit": "13ccb5ea05deaa3ff9c8ba5c78d1e37756cc14b5",
+        "path": "tools/llm/web-search/SKILL.md",
+        "git_blob_sha": "b823357e968deef7963d0b0bfa67daaf19905ae7"
+      },
+      "runtime": "belt CLI (inference.sh)",
+      "codex_scope": "user"
+    }
+  ]
+}
