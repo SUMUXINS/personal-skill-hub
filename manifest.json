@@ -28,7 +28,7 @@
     {
       "name": "jianying-postpartum-batch",
       "local_path": "skills/jianying-postpartum-batch",
-      "sha256": "06e2e7ce2032d87a0f9d35973da9a9f8aa58f540f3b2b669d376f2938c5c306b",
+      "sha256": "653b601f74dcc73e39e11bb5c60405bbe9c3e73e5c0f938d4231fd055316b1ab",
       "source": {
         "repo": "SUMUXINS/personal-skill-hub",
         "path": "skills/jianying-postpartum-batch/SKILL.md"
