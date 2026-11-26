@@ -34,6 +34,17 @@
         "path": "skills/jianying-postpartum-batch/SKILL.md"
       },
       "codex_scope": "user"
+    },
+    {
+      "name": "kos-rough-cut",
+      "local_path": "skills/kos-rough-cut",
+      "sha256": "e872cecde36976edff14f7b14cac90c6f19b244ff6debfd801ad190a79a3851f",
+      "source": {
+        "repo": "SUMUXINS/personal-skill-hub",
+        "path": "skills/kos-rough-cut/SKILL.md"
+      },
+      "runtime": "ChatCut",
+      "codex_scope": "user"
     }
   ]
 }

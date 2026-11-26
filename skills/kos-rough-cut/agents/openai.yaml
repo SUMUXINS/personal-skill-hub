@@ -1,0 +1,3 @@
+interface:
+  display_name: "KOS 粗剪"
+  short_description: "在 ChatCut 按脚本粗剪口播，核对剪点、单行字幕和配音位"
