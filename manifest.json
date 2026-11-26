@@ -38,7 +38,7 @@
     {
       "name": "kos-rough-cut",
       "local_path": "skills/kos-rough-cut",
-      "sha256": "e872cecde36976edff14f7b14cac90c6f19b244ff6debfd801ad190a79a3851f",
+      "sha256": "64ab74053a67961830ce4f3651a2f1bafa650ebed4877ef4ddc903cabbcafea3",
       "source": {
         "repo": "SUMUXINS/personal-skill-hub",
         "path": "skills/kos-rough-cut/SKILL.md"
