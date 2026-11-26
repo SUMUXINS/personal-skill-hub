@@ -14,6 +14,16 @@
       },
       "runtime": "belt CLI (inference.sh)",
       "codex_scope": "user"
+    },
+    {
+      "name": "jianying-cover-batch",
+      "local_path": "skills/jianying-cover-batch",
+      "sha256": "cf4a1d8bb04bc73bfcfc0550d172c96f47639774603c138ec6b07462ef058d4e",
+      "source": {
+        "repo": "SUMUXINS/personal-skill-hub",
+        "path": "skills/jianying-cover-batch/SKILL.md"
+      },
+      "codex_scope": "user"
     }
   ]
 }
