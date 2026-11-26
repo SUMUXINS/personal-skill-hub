@@ -18,7 +18,7 @@
     {
       "name": "jianying-cover-batch",
       "local_path": "skills/jianying-cover-batch",
-      "sha256": "cf4a1d8bb04bc73bfcfc0550d172c96f47639774603c138ec6b07462ef058d4e",
+      "sha256": "d3020f9069d1088a84882ce7d4cf57268640dee728d5d489e61f630e9df3d03f",
       "source": {
         "repo": "SUMUXINS/personal-skill-hub",
         "path": "skills/jianying-cover-batch/SKILL.md"
