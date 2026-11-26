@@ -1,0 +1,3 @@
+interface:
+  display_name: "剪映口播批量包装"
+  short_description: "按内容类型匹配镜头、花字和音效，生成剪映批量包装清单"

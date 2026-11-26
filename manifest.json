@@ -24,6 +24,16 @@
         "path": "skills/jianying-cover-batch/SKILL.md"
       },
       "codex_scope": "user"
+    },
+    {
+      "name": "jianying-postpartum-batch",
+      "local_path": "skills/jianying-postpartum-batch",
+      "sha256": "06e2e7ce2032d87a0f9d35973da9a9f8aa58f540f3b2b669d376f2938c5c306b",
+      "source": {
+        "repo": "SUMUXINS/personal-skill-hub",
+        "path": "skills/jianying-postpartum-batch/SKILL.md"
+      },
+      "codex_scope": "user"
     }
   ]
 }
