@@ -4,6 +4,8 @@
 
 本仓库是一个可复制、可审计的 Mac + Windows + Codex Skill 库，并附带 ChatGPT 端的私有技能插件。**仓库同步不代表 ChatGPT 或 Codex 自动部署，必须分别执行对应安装/更新步骤。**
 
+做小红书 KOS 视频时，可以从 [剪辑工作流](docs/kos-editing.md) 找粗剪、剪映包装、素材库和数字人分镜的入口。
+
 ## 0. 这套系统实际能做什么
 
 - Mac、Windows：从同一私有仓库取得固定版本的 `web-search`，安装到当前用户的 `$HOME/.agents/skills/web-search`（Codex 全局用户级 Skill）。
